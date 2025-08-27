@@ -26,7 +26,7 @@
 
 1. Клонувати репозиторій:  
 ```bash
-git clone https://github.com/<your-username>/dsbot.git
+git clone https://github.com/bsenichak/dsbot.git
 cd dsbot
 ```
 
